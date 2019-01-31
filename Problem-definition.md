@@ -46,7 +46,7 @@ b.Machine should be controlled by arm.
 c.Should be user friendly.
 
 
-**Prioritize the identified design objectives**
+**1.2 Prioritize the identified design objectives**
 
 
 Objectives | safety | cost| user friendly| score|
@@ -57,11 +57,17 @@ user friendly|0|0|****|0
 
 
 Goals can be ranked in order of decreasing value of importance and hence it is safety ,cost and user friendly.
+1.Safety
+2.User friendly
+3.Cost
 
 Based on the information gathered through interaction with client, initial survey and completing phase the problem statement is formulated as follow
 
+**Problem definition version 1.1**
 
-**Constraints**
+Gestured Machine should not have sharp edges ,that should be safety to handle, user friendly and affordable  
+
+**1.3 Constraints**
 
 a.cost of the machine should not exceed Rs.5000.
 
@@ -69,6 +75,14 @@ b.Gestured machine should light enough to carry.
 
 c.The device should complete within 4months.
 
-**Functions**
+**Problem definition version 1.2**
+
+Gestured Machine should not have sharp edges, that should be safety to handle, user friendly and affordable.
+
+**1.3 Functions**
 
 The machine will handle small objects so that it will be helpful in the manufacture industries(watch manufacturing).
+
+**Problem definition version 1.3**
+
+The machine should lift the objects of maximum 50 grams, so that it will be helpful in the manufacturing of watches .The machine should be light enough to carry , that should be affordable, should be safety, and that should be completed within 4  months
