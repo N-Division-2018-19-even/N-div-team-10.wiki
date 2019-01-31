@@ -21,9 +21,14 @@ QUESTIONS| ANSWER| CATEGORY
 3.While lifting the machine it may loose few inner materials| Machine should not have sharp edges and should be non-corrosive
 
 **1.1 Prepare a list of design objectives**
+
+
 a.gestured machine should lift the objects of maximum 50 gms.
+
 b.Machine should be controlled by arm.
+
 c.Should be user friendly.
+
 
 **Prioritize the identified design objectives**
 
@@ -35,8 +40,11 @@ gesture control|1|****|1|2
 user friendly|0|0|****|0
 
 **Constraints**
+
 a.cost of the machine should not exceed Rs.5000.
+
 b.Gestured machine should light enough to carry.
+
 c.The device should complete within 4months.
 
 **Functions**
