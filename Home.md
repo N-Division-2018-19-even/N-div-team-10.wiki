@@ -11,7 +11,10 @@ QUESTIONS| ANSWER| CATEGORY
 9.What is the maximum size of the object that the machine has to pick| Object should be not weigh more than 50 grams | constraint|
 10.How the palm of the model should appear| It should be a two fingered palm which will be picking and placing objects|Objective|
 
+
+
 **OBSERVATIONS FROM THE SURVEY**
+
 
 
 |OBSERVATION FROM SURVEY| REQUIREMENTS|
