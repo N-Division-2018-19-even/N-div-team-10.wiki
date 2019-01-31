@@ -31,22 +31,22 @@
 ### 9. LED 
 ![](https://cdn-shop.adafruit.com/1200x900/297-00.jpg)
 ### A light-emitting diode is a semiconductor light source that emits light when current flows through it.
-### Toy servo SG90
+### 10. Toy servo SG90
 ![](https://cdn.sparkfun.com/assets/learn_tutorials/5/2/6/servo_6.jpg)
 ### Servo motors are an easy way to add motion to your electronics projects. Originally used in remote-controlled cars and airplanes, they now crop up in all sorts of other applications. They’re useful because you can precisely control the positioning of these motors. Instruct them where to point, and they’ll do it for you.
-### Stepper Motor 28BYJ48
+### 11. Stepper Motor 28BYJ48
 ![](http://42bots.com/wp-content/uploads/2014/02/stepper01.jpg)
 ### The 28BYJ-48 is a small, cheap, 5 volt geared stepping motors. These stepping motors are apparently widely used to control things like automated blinds, A/C units and are mass produced Due to the gear reduction ratio of *approximately* 64:1 it offers decent torque for its size at speeds of about 15 rotations per minute (RPM). With some software “trickery” to accelerate gradually and a higher voltage power source (I tested them with 12 volts DC) I was able to get about 25+ RPM. These little steppers can be purchased together with a small breakout board for the Arduino compatible ULN2003 stepper motor driver for less than $5. Quite a bargain, compared to the price of a geared DC motor, a DC motor controller and a wheel encoder! The low cost and small size makes the 28BYJ-48 an ideal option for small robotic applications, and an excellent introduction to stepper motor control with Arduino.
-### Stepper Motor Driver ULN2003
+### 12. Stepper Motor Driver ULN2003
 ![](https://www.elecrow.com/wiki/images/thumb/f/ff/ULN2003_stepper_driver1.jpg/400px-ULN2003_stepper_driver1.jpg)
-### The most easy module to learn how to control the Stepper and finish the simple project.The logic control voltage:3~5.5V. Motor Supply Voltage: 5~ 15V it can sink 500mA from a 50V supply,but you'd better limit the driver voltage under 15v.Operating temperature: -25 degree Celsius ~ +90 degree Celsius
-### Jumper wire male to female and female to female
+###  The most easy module to learn how to control the Stepper and finish the simple project.The logic control voltage:3~5.5V. Motor Supply Voltage: 5~ 15V it can sink 500mA from a 50V supply,but you'd better limit the driver voltage under 15v.Operating temperature: -25 degree Celsius ~ +90 degree Celsius
+### 13. Jumper wire male to female and female to female
 ![](https://blog.sparkfuneducation.com/hs-fs/hubfs/EDU/BLOG%20Images/Jan%202018/A_few_Jumper_Wires.jpg?width=640&name=A_few_Jumper_Wires.jpg)
 ### Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed. Fairly simple. In fact, it doesn’t get much more basic than jumper wires.
-### 12V 2A Adapter
+### 14. 12V 2A Adapter
 ![](https://images-na.ssl-images-amazon.com/images/I/51yjmAiAOXL._SX425_.jpg)
 ### 2A adapter is used for giving higher current than the 1A adapter. The current rating of an adapter is determined by the current requirement at the load of the adapter from where we connect our mobiles, etc to charge. The circuit conditions such as biasing, rating of various devices used such as capacitors and transistors are designed according to the requirement of current at the load.
-### 7850 IC
+### 15. 7850 IC
 ![](https://www.engineersgarage.com/sites/default/files/7805_0.jpg)
 ### 7805 is a voltage regulator integrated circuit. It is a member of 78xx series of fixed linear voltage regulator ICs. The voltage source in a circuit may have fluctuations and would not give the fixed voltage output. The voltage regulator IC maintains the output voltage at a constant value. The xx in 78xx indicates the fixed output voltage it is designed to provide. 7805 provides +5V regulated power supply. Capacitors of suitable values can be connected at input and output pins depending upon the respective voltage levels.
 
