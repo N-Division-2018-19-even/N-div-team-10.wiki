@@ -1,19 +1,5 @@
 # INTRODUCTION
 ## Robots are playing an important role in automation across all the sectors like construction, military, medical, manufacturing, etc. After making some basic robots like line follower robot, computer controlled robot, etc, we have developed this accelerometer based gesture controlled robot by using arduino uno. In this project we have used hand motion to drive the robot. For this purpose we have used accelerometer which works on acceleration.A gesture controlled robot is controlled by using hand in place of any other method like buttons or joystick. Here one only needs to move hand to control the robot. A transmitting device is used in your hand which contains RF Transmitter and accelero-meter. This will transmit command to robot so that it can do the required task like moving forward, reverse, turning left, turning right and stop. All these tasks will be performed by using hand gesture.
-# LINKS
-https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino
-https://store.arduino.cc/usa/arduino-mega-2560-rev3
-https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
-https://www.chegg.com/homework-help/definitions/dc-motor-2
-http://www.geeetech.com/wiki/index.php/One-Channel_Relay_module
-https://www.elprocus.com/potentiometer-construction-working-and-applications/
-https://www.makeuseof.com/tag/what-is-breadboard/
-https://learn.sparkfun.com/tutorials/hobby-servo-tutorial
-https://42bots.com/tutorials/28byj-48-stepper-motor-with-uln2003-driver-and-arduino-uno/
-https://www.elecrow.com/wiki/index.php?title=ULN2003_Stepper_Motor_Driver
-https://blog.sparkfuneducation.com/what-is-jumper-wire
-https://www.quora.com/What-is-the-difference-between-1A-adapter-and-2A-adapter-in-mobile
-https://www.engineersgarage.com/electronic-components/7805-voltage-regulator-ic
 
 
 
@@ -63,5 +49,20 @@ https://www.engineersgarage.com/electronic-components/7805-voltage-regulator-ic
 ### 7850 IC
 ![](https://www.engineersgarage.com/sites/default/files/7805_0.jpg)
 ### 7805 is a voltage regulator integrated circuit. It is a member of 78xx series of fixed linear voltage regulator ICs. The voltage source in a circuit may have fluctuations and would not give the fixed voltage output. The voltage regulator IC maintains the output voltage at a constant value. The xx in 78xx indicates the fixed output voltage it is designed to provide. 7805 provides +5V regulated power supply. Capacitors of suitable values can be connected at input and output pins depending upon the respective voltage levels.
+
+# LINKS
+https://circuitdigest.com/microcontroller-projects/accelerometer-based-hand-gesture-controlled-robot-using-arduino
+https://store.arduino.cc/usa/arduino-mega-2560-rev3
+https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+https://www.chegg.com/homework-help/definitions/dc-motor-2
+http://www.geeetech.com/wiki/index.php/One-Channel_Relay_module
+https://www.elprocus.com/potentiometer-construction-working-and-applications/
+https://www.makeuseof.com/tag/what-is-breadboard/
+https://learn.sparkfun.com/tutorials/hobby-servo-tutorial
+https://42bots.com/tutorials/28byj-48-stepper-motor-with-uln2003-driver-and-arduino-uno/
+https://www.elecrow.com/wiki/index.php?title=ULN2003_Stepper_Motor_Driver
+https://blog.sparkfuneducation.com/what-is-jumper-wire
+https://www.quora.com/What-is-the-difference-between-1A-adapter-and-2A-adapter-in-mobile
+https://www.engineersgarage.com/electronic-components/7805-voltage-regulator-ic
 
   
