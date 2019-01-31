@@ -1,6 +1,11 @@
+**Case study**
+
 1 Need statement:**"Gesture based Robotics"**
+
 2 Designers:**Enrique Coronado,Jessica Villalobos**
+
 3 Client:**Sanjeev kavale**
+
 4 Users:**Science museum**
 
 QUESTIONS| ANSWER| CATEGORY
@@ -16,6 +21,9 @@ QUESTIONS| ANSWER| CATEGORY
 9.What is the maximum size of the object that the machine has to pick| Object should be not weigh more than 50 grams | constraint|
 10.How the palm of the model should appear| It should be a two fingered palm which will be picking and placing objects|Objective|
 
+Brainstorming and basic literature survey helps the design team to understand the problem and helps to arrive at defining problem statement.
+
+Following was the information obtained through basic research and customer interaction.
 
 
 **OBSERVATIONS FROM THE SURVEY**
@@ -41,11 +49,17 @@ c.Should be user friendly.
 **Prioritize the identified design objectives**
 
 
-Objectives | weight | gesture control | user friendly| score|
+Objectives | safety | gesture control | user friendly| score|
 |-|-|-|-|-|
-weight|****|0|0|1
+safety|****|0|0|1
 gesture control|1|****|1|2
 user friendly|0|0|****|0
+
+
+Goals can be ranked in order of decreasing value of importance and hence it is safety ,cost and user friendly.
+
+Based on the information gathered through interaction with client, initial survey and completing phase the problem statement is formulated as follow
+
 
 **Constraints**
 
