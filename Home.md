@@ -24,4 +24,19 @@ b.Machine should be controlled by arm
 c.Should be user friendly
 
 **Prioritize the identified design objectives**
-Objectives | weight |gesture control |user friendly
+
+
+Objectives | weight | gesture control | user friendly| score|
+|-|-|-|-|-|
+weight|****|0|0|1
+gesture control|1|****|1|2
+user friendly|0|0|****|0
+
+**Constraints**
+a.cost of the machine should not exceed Rs.5000.
+b.Gestured machine should light enough to carry.
+c.The device should complete within 4months.
+
+**Functions**
+
+The machine will handle small objects so that it will be helpful in the manufacture industries(watch manufacturing).
