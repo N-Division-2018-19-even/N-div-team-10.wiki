@@ -49,10 +49,10 @@ c.Should be user friendly.
 **Prioritize the identified design objectives**
 
 
-Objectives | safety | gesture control | user friendly| score|
+Objectives | safety | cost| user friendly| score|
 |-|-|-|-|-|
 safety|****|0|0|1
-gesture control|1|****|1|2
+cost|1|****|1|2
 user friendly|0|0|****|0
 
 
