@@ -1,3 +1,8 @@
+1 Need statement:**"Gesture based Robotics"**
+2 Designers:**Enrique Coronado,Jessica Villalobos**
+3 Client:**Sanjeev kavale**
+4 Users:**Science museum**
+
 QUESTIONS| ANSWER| CATEGORY
 -|-|-
 1.What type of a gesture based robot is expected| Hand gestures(arm)| Objective|
