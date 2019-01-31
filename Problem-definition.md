@@ -51,9 +51,9 @@ c.Should be user friendly.
 
 Objectives | safety | cost| user friendly| score|
 |-|-|-|-|-|
-safety|****|0|0|1
+safety|****|1|0|1
 cost|1|****|1|2
-user friendly|0|0|****|0
+user friendly|1|0|****|1
 
 
 Goals can be ranked in order of decreasing value of importance and hence it is safety ,cost and user friendly.
