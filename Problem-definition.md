@@ -16,7 +16,7 @@ QUESTIONS| ANSWER| CATEGORY
 4.Should the model be designed in such a way that it can be used only by adults?|Usage of the model should not be limited to a particular age-group, it should also be safe to be used by children.|Objective|
 5.What should be the level of ease of handling of the machine?| It should not be too much sophisticated and should be user-friendly.|Objective|
 6.What should be the average weight of the model?|Any particular small size so that it is light enough to carry it|Objective|
-7.What should be the average size of the machine| 1 ft by 1 ft by 1 ft| Constraint|
+7.What should be the average size of the machine| 1 ft x 1 ft x 1 ft| Constraint|
 8.What is the time constraint to complete the construction of this model| Approximately 4 months|Constraint|
 9.What is the maximum size of the object that the machine has to pick| Object should be not weigh more than 50 grams | constraint|
 10.Why do you think a gesture-based machine is needed in today's world?|To reduce human work in handling too small objects like objects used in watch manufacturing| Function|
