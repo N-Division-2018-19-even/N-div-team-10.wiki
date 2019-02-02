@@ -1,7 +1,7 @@
 QUESTIONS| ANSWER| CATEGORY
 -|-|-
 1.What type of a gesture based robot is expected| Hand gestures(arm)| Objective|
-2.What is the budget for the required machine?| Within rupees 4000|Objective|
+2.What is the budget for the required machine?| It should be affordable|Objective|
 3.How the palm of the model should appear| It should be a two fingered palm which will be picking and placing objects|Objective|
 4.Should the model be designed in such a way that it can be used only by adults?|Usage of the model should not be limited to a particular age-group, it should also be safe to be used by children.|Objective|
 5.What should be the level of ease of handling of the machine?| It should not be too much sophisticated and should be user-friendly.|Objective|
@@ -12,8 +12,7 @@ QUESTIONS| ANSWER| CATEGORY
 10.Why do you think a gesture-based machine is needed in today's world?|To reduce human work in handling too small objects like objects used in watch manufacturing| Function|
 11.Should we code the machine or use a sensor to catch our gesture?| According to ease of making and handling| Function|
 12.Can this gesture-based robot be used by a common man?| It can be used to by labors at construction sites to lift and place different materials| Function|
-13.
-13.
+
 
 
 
@@ -23,9 +22,9 @@ QUESTIONS| ANSWER| CATEGORY
 
 |OBSERVATION FROM SURVEY| REQUIREMENTS|
 |-----------------------|-------------|
-1.Based on the weight of the machine and weight of the object can easily carry| The object weight should not exceed 50 grams
-2.Based on the cost of competing products in the market| cost of the gestured machine lie within the range of Rs.3500 to Rs.4000
-3.While lifting the machine it may loose few inner materials| Machine should not have sharp edges and should be non-corrosive
+1.The cost of the gesture based machine in the market is around rupees 2500 .|Rupees 3000|
+2.They are used by physically challenged people to navigate and are used in scientist laboratories.|The model should be highly precise|
+3.A gesture based machine can handle light weight objects| The size of the objects to be picked by the machine should not exceed 50 grams| 
 
 **1.1 Prepare a list of design objectives**
 
