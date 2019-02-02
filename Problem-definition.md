@@ -1,6 +1,6 @@
 **Case study**
 
-1 Need statement:**"Gesture based Robotics"**
+1 Need statement:**"Gesture based Robotics"**Gesture based robotics is slowly gaining its momentum in industrial applications.A science museum is interested in showcasing this new trend.
 
 2 Designers:**Shraddha Mestri, Rachana Sajjan, Vardaan, Vineet Lokur**
 
