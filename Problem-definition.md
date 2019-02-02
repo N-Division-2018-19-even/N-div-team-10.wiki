@@ -2,7 +2,7 @@
 
 1 Need statement:**"Gesture based Robotics"**
 
-2 Designers:**Shraddha, Rachana, Vardaan, Vineet**
+2 Designers:**Shraddha Mestri, Rachana Sajjan, Vardaan, Vineet Lokur**
 
 3 Client:**Sanjeev Kavale**
 
