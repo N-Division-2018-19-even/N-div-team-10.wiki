@@ -75,7 +75,7 @@ a.cost of the machine should not exceed Rs.5000.
 
 b.Gestured machine should light enough to carry.
 
-c.The device should complete within 4months.
+c.The device should complete within 4 months.
 
 **Problem definition version 1.2**
 
@@ -83,7 +83,8 @@ Gestured Machine should not have sharp edges, that should be safety to handle, u
 
 **1.3 Functions**
 
-The machine will handle small objects so that it will be helpful in the manufacture industries(watch manufacturing).
+1.The gesture-based machine developed should sense the human gesture and accordingly perform the same action. 
+2.It should be able to pick a particular object after catching the human gesture and drop the picked object in a place. 3.The two fingers of the palm should be used by the machine to pick up the objects.
 
 **Problem definition version 1.3**
 
