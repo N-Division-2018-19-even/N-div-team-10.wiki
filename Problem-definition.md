@@ -11,7 +11,7 @@
 QUESTIONS| ANSWER| CATEGORY
 -|-|-
 1.What type of a gesture based robot is expected| Hand gestures(arm)| Objective|
-2.What is the budget for the required machine?| Within rupees 4000|Objective|
+2.What is the budget for the required machine?| It should be affordable|Objective|
 3.How the palm of the model should appear| It should be a two fingered palm which will be picking and placing objects|Objective|
 4.Should the model be designed in such a way that it can be used only by adults?|Usage of the model should not be limited to a particular age-group, it should also be safe to be used by children.|Objective|
 5.What should be the level of ease of handling of the machine?| It should not be too much sophisticated and should be user-friendly.|Objective|
